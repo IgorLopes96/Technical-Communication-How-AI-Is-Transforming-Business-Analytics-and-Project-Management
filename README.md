@@ -8,4 +8,4 @@ Final group presentation from my Technical Communication course at the Universit
 
 Slides: [ai-in-analytics-and-pm-slides.pptx](ai-in-analytics-and-pm-slides.pptx)
 
-[Back to the main project](../README.md)
+[Back to the main project](../analytics-bridge)
